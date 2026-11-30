@@ -202,3 +202,13 @@ body::after{opacity:.045}
 .project-visual{flex-shrink:0}
 .project-info{display:flex;flex:1;flex-direction:column}
 .project-bottom{margin-top:auto}
+
+/* Keep the mobile header compact; place its contact link inside the menu. */
+.mobile-contact-link{display:none}
+@media(max-width:680px){
+  .site-header{justify-content:space-between;gap:14px}
+  .site-header .wordmark{min-width:0;white-space:nowrap}
+  .site-header .wordmark>span{min-width:0}
+  .nav-contact{display:none;margin:0;padding:0}
+  .main-nav .mobile-contact-link{display:block;margin-top:8px;padding:14px 0 8px;border-top:1px solid var(--line);border-bottom:0;color:var(--ink);font-weight:700}
+}
