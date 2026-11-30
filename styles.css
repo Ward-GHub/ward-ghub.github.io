@@ -212,3 +212,12 @@ body::after{opacity:.045}
   .nav-contact{display:none;margin:0;padding:0}
   .main-nav .mobile-contact-link{display:block;margin-top:8px;padding:14px 0 8px;border-top:1px solid var(--line);border-bottom:0;color:var(--ink);font-weight:700}
 }
+
+/* Stack credential issuer and date on separate lines on phones. */
+@media(max-width:680px){
+  .credential-row{grid-template-columns:30px minmax(0,1fr) 38px;grid-template-rows:auto auto auto;align-items:start;column-gap:10px;row-gap:6px}
+  .credential-row .credential-title{grid-column:2;grid-row:1;line-height:1.25}
+  .credential-row .credential-meta:nth-child(3){grid-column:2;grid-row:2;min-width:0;line-height:1.45;overflow-wrap:anywhere}
+  .credential-row .credential-meta:nth-child(4){grid-column:2;grid-row:3;min-width:0;line-height:1.4;color:#8a958d}
+  .credential-row .credential-mark{grid-column:3;grid-row:1 / span 3;align-self:start}
+}
