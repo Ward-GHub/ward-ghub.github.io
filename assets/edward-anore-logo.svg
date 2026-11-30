@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Edward Anore W-shaped truss logo</title>
+  <circle cx="60" cy="60" r="55" fill="none" stroke="#18332e" stroke-width="2.2"/>
+  <g fill="none" stroke="#18332e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 40H96M28 80H92"/>
+    <path d="M33 82 43 40M77 40 87 82"/>
+  </g>
+  <path d="M43 40 52 80 60 40 68 80 77 40" fill="none" stroke="#668b68" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f3f0e8" stroke="#e9754f" stroke-width="2">
+    <circle cx="43" cy="40" r="3.2"/>
+    <circle cx="60" cy="40" r="3.2"/>
+    <circle cx="77" cy="40" r="3.2"/>
+    <circle cx="52" cy="80" r="3.2"/>
+    <circle cx="68" cy="80" r="3.2"/>
+  </g>
+</svg>
